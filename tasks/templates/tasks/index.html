@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<body>
+<h1>My First Django Template</h1>
+ <p>Tasks we have</p>
+{% for obj in all_data %}
+{{obj.title}} <a href="edit/?id={{obj.id}}"><button>EDIT</button></a><a href="delete/?id={{obj.id}}"><button>DELETE</button></a><br/>
+{% endfor %}
+
+</body>
